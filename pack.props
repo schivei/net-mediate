@@ -17,6 +17,7 @@
     <IsPackable>true</IsPackable>
     <PackOnBuild>false</PackOnBuild>
     <PackageVersion>$(Version)</PackageVersion>
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="10.0.15" />
     <ReleaseVersion>$(Version)</ReleaseVersion>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>

@@ -29,7 +29,7 @@
 	</ItemGroup>
 	<ItemGroup>
 		<PackageReference Include="GenDI" Version="2026.11.6.106" />
-		<PackageReference Include="Microsoft.Bcl.AsyncInterfaces" Version="10.0.14" />
+		<PackageReference Include="Microsoft.Bcl.AsyncInterfaces" Version="10.0.15" />
 		<PackageReference Include="System.Collections.Immutable" Version="10.0.14" />
 	</ItemGroup>
 

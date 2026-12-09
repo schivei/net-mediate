@@ -16,8 +16,8 @@
             <PrivateAssets>runtime; compile; contentfiles</PrivateAssets>
         </PackageReference>
         <PackageReference Include="BenchmarkDotNet" Version="0.15.8" />
-        <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.16" />
-        <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.16" />
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
+        <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
         <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />
     </ItemGroup>
     <ItemGroup>

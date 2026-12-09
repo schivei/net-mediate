@@ -26,7 +26,7 @@
 	  </PackageReference>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
     <ProjectReference Include="..\..\src\NetMediate.Moq\NetMediate.Moq.csproj" />
     <ProjectReference Include="..\..\src\NetMediate\NetMediate.csproj" />
     <!-- Analyzer-only reference so the test project exercises the current local generator without restoring a stale package copy. -->

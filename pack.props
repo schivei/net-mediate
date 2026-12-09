@@ -17,7 +17,6 @@
     <IsPackable>true</IsPackable>
     <PackOnBuild>false</PackOnBuild>
     <PackageVersion>$(Version)</PackageVersion>
-    <ReleaseVersion>$(Version)</ReleaseVersion>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <NoWarn>$(NoWarn);nullable</NoWarn>
